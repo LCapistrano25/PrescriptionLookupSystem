@@ -1,41 +1,34 @@
-# NaTampa - Gerenciador de Receitas
+# NaTampa
 
-NaTampa é uma aplicação web moderna para busca, visualização e gerenciamento de receitas culinárias. O projeto integra uma interface intuitiva com uma API robusta para fornecer uma experiência completa aos usuários interessados em culinária.
+Interface web para consultar receitas culinárias, salvar favoritas e montar o cardápio da semana. Consome a [RecipeAPI](https://github.com/LCapistrano25/RecipeAPI), feita em Django.
 
-## 🚀 Funcionalidades
+## O que faz
 
-- **Autenticação de Usuário**: Sistema de login seguro para acesso a funcionalidades personalizadas.
-- **Exploração de Receitas**: Visualização de uma ampla variedade de receitas com busca em tempo real.
-- **Detalhes da Receita**: Informações completas sobre ingredientes, modo de preparo e tempos de cozimento.
-- **Favoritos**: Possibilidade de salvar suas receitas preferidas para acesso rápido.
-- **Receitas da Semana**: Planejamento semanal de refeições integrado à plataforma.
-- **Interface Responsiva**: Design adaptável para diferentes tamanhos de tela (desktop e mobile).
+- Login de usuário com token
+- Lista de receitas
+- Página de detalhes, com ingredientes e modo de preparo
+- Receitas favoritas
+- Receitas da semana
+- Sugestão de receita aleatória
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias
 
-- **Frontend**:
-  - HTML5 & CSS3
-  - JavaScript (ES6+)
-  - [Font Awesome](https://fontawesome.com/) para ícones
-- **Backend**:
-  - API REST desenvolvida em Python (Django/Flask)
-  - Banco de dados remoto
+HTML · CSS · JavaScript, sem framework
 
-## 📂 Estrutura do Projeto
+## Estrutura
 
-- `/html`: Contém as páginas da aplicação.
-- `/css`: Estilos organizados por componente/página.
-- `/javascript`: Lógica de interação e integração com a API.
+| Pasta | Conteúdo |
+|---|---|
+| `html/` | Páginas |
+| `css/` | Estilos de cada página |
+| `javascript/` | Lógica de cada página e chamadas à API |
 
-## 🔑 Credenciais de Acesso
+## Como rodar
 
-Para fins de teste e demonstração, utilize as seguintes credenciais:
+```bash
+git clone https://github.com/LCapistrano25/PrescriptionLookupSystem.git
+cd PrescriptionLookupSystem
+python -m http.server 5500
+```
 
-- **Usuário**: Victor
-- **Senha**: Solucoes#1234
-
-## ⚙️ Como Executar
-
-Como este é um projeto frontend baseado em arquivos estáticos, basta abrir o arquivo `html/login.html` em seu navegador ou utilizar uma extensão como o *Live Server* no VS Code para uma experiência melhor.
-
----
+Abra `http://127.0.0.1:5500/html/login.html`. Para entrar, é preciso ter um usuário cadastrado na RecipeAPI.
